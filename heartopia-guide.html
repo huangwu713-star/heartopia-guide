@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>心动小镇攻略站 · Heartopia Guide | 礼包码 钓鱼 食谱 居民</title>
+<meta name="description" content="Heartopia心动小镇中文攻略：最新有效礼包码、94种钓鱼图鉴、98道食谱、36位居民好感、家园建造。每日更新。Heartopia guide with gift codes, fishing, recipes, NPCs.">
+<meta property="og:title" content="心动小镇攻略站 · Heartopia Guide">
+<meta property="og:description" content="最新礼包码、钓鱼图鉴、料理食谱、居民好感全攻略 | Latest codes, fishing, recipes, NPC guides">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --rose:#d4607a;--rose-l:#fdedf1;--rose-b:#a8445c;
+  --sage:#3d9e72;--sage-l:#e4f5ed;--sage-b:#286b4c;
+  --lav:#6e5ec8;--lav-l:#eceafa;--lav-b:#4e40a8;
+  --amb:#bf7228;--amb-l:#fdf0e0;--amb-b:#945519;
+  --sky:#3490b8;--sky-l:#e1f2fa;--sky-b:#1f6a90;
+  --teal:#2aa0a6;--teal-l:#e0f4f5;--teal-b:#1a7478;
+  --ink:#251d38;--ink2:#524869;--ink3:#8c809c;
+  --bg:#faf8f5;--white:#fff;
+  --bdr:rgba(37,29,56,.09);--bdr2:rgba(37,29,56,.18);
+  --r:14px;--rsm:9px;--rlg:20px;
+}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15px}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none;background:none}
+h1,h2,h3,h4{font-family:'Nunito',sans-serif;line-height:1.2}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:300;background:rgba(250,248,245,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--bdr);display:flex;align-items:center;gap:10px;padding:0 clamp(1rem,4vw,2.5rem);height:56px}
+.logo{display:flex;align-items:center;gap:9px;flex-shrink:0;cursor:pointer}
+.logo-mark{width:33px;height:33px;border-radius:10px;background:var(--rose);display:flex;align-items:center;justify-content:center;font-size:17px}
+.logo-text{font-weight:900;font-size:15px;line-height:1.2}
+.logo-text small{display:block;font-size:10px;color:var(--ink3);font-weight:400}
+.navlinks{display:flex;list-style:none;flex:1;justify-content:center;gap:2px}
+.navlinks a{font-size:13px;font-weight:500;color:var(--ink2);padding:5px 11px;border-radius:8px;transition:all .15s;white-space:nowrap;cursor:pointer}
+.navlinks a:hover,.navlinks a.on{background:var(--rose-l);color:var(--rose-b)}
+.nav-r{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.nsearch{display:flex;align-items:center;gap:5px;background:var(--white);border:1px solid var(--bdr2);border-radius:22px;padding:5px 12px;font-size:12px;color:var(--ink3);min-width:120px;transition:border-color .2s}
+.nsearch:hover{border-color:var(--rose)}
+.nsearch svg{width:12px;height:12px;flex-shrink:0}
+.langbtn{background:var(--lav-l);color:var(--lav-b);border-radius:7px;padding:4px 10px;font-size:12px;font-weight:700;transition:background .15s}
+.langbtn:hover{background:#ddd9f8}
+
+/* HERO */
+.hero{text-align:center;padding:clamp(44px,7vw,80px) clamp(1rem,4vw,2rem) clamp(32px,5vw,52px);max-width:800px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:5px;background:var(--lav-l);color:var(--lav-b);border-radius:20px;padding:4px 15px;font-size:11px;font-weight:700;letter-spacing:.08em;margin-bottom:16px}
+.hero h1{font-size:clamp(28px,6vw,54px);font-weight:900;color:var(--ink);margin-bottom:13px}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.hero-sub{font-size:14px;color:var(--ink2);max-width:440px;margin:0 auto 26px;line-height:1.8}
+.hero-ctas{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.btnp{background:var(--rose);color:#fff;border-radius:22px;padding:10px 20px;font-size:13px;font-weight:700;transition:opacity .15s,transform .1s}
+.btnp:hover{opacity:.85}
+.btnp:active{transform:scale(.97)}
+.btng{background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:22px;padding:10px 20px;font-size:13px;font-weight:500;transition:border-color .2s}
+.btng:hover{border-color:var(--rose);color:var(--rose-b)}
+
+/* WRAP */
+.w{max-width:1100px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.sec{padding-bottom:clamp(44px,6vw,68px)}
+.sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.st{font-size:18px;font-weight:900;display:flex;align-items:center;gap:7px}
+.sm{font-size:13px;color:var(--ink3);font-weight:500;transition:color .15s;cursor:pointer}
+.sm:hover{color:var(--rose)}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:9px;margin-bottom:clamp(36px,6vw,60px)}
+.stat{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rsm);padding:13px 11px;text-align:center}
+.sn{font-size:26px;font-weight:900;line-height:1}
+.sn span{font-size:13px;color:var(--ink3)}
+.sl{font-size:11px;color:var(--ink3);margin-top:3px}
+
+/* CODE BOX */
+.cbox{background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--rlg);padding:clamp(16px,3vw,24px);margin-bottom:clamp(32px,5vw,56px)}
+.cb-hd{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.cb-hd h2{font-size:16px;font-weight:900;display:flex;align-items:center;gap:7px}
+.cb-hd a{font-size:12px;color:var(--rose);font-weight:600;cursor:pointer}
+.cb-sub{font-size:12px;color:var(--ink3);margin-bottom:16px;line-height:1.65}
+.cb-sub b{color:var(--amb-b)}
+.pill{display:inline-flex;align-items:center;font-size:10px;font-weight:800;padding:2px 8px;border-radius:20px;letter-spacing:.06em}
+.pill-v{background:var(--sage);color:#fff}
+.pill-new{background:var(--rose);color:#fff}
+.codes{display:flex;flex-direction:column;gap:6px}
+.cr{display:flex;align-items:center;gap:9px;background:var(--bg);border:1px solid var(--bdr);border-radius:var(--rsm);padding:9px 12px;transition:border-color .15s}
+.cr:hover{border-color:var(--bdr2)}
+.cr-c{font-family:'Courier New',monospace;font-size:12.5px;font-weight:700;color:var(--lav-b);letter-spacing:.04em;min-width:155px;flex-shrink:0}
+.cr-r{flex:1;font-size:12px;color:var(--ink2);line-height:1.45}
+.cr-r b{color:var(--ink)}
+.bcopy{background:var(--lav-l);color:var(--lav-b);border-radius:6px;padding:5px 11px;font-size:11.5px;font-weight:700;flex-shrink:0;white-space:nowrap;transition:background .15s,transform .1s}
+.bcopy:hover{background:#dbd8f8}
+.bcopy:active{transform:scale(.95)}
+.bcopy.ok{background:var(--sage-l);color:var(--sage-b)}
+.cb-how{margin-top:14px;padding-top:13px;border-top:1px solid var(--bdr);display:flex;gap:9px}
+.cb-how p{font-size:11.5px;color:var(--ink3);line-height:1.7}
+.cb-how b{color:var(--ink2)}
+.cb-note{margin-top:9px;background:var(--amb-l);border-left:3px solid var(--amb);border-radius:0 8px 8px 0;padding:8px 12px;font-size:11.5px;color:var(--amb-b);line-height:1.6}
+
+/* DATA PANEL */
+.dpanel{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);overflow:hidden}
+.dtabs{display:flex;border-bottom:1px solid var(--bdr);background:var(--bg);overflow-x:auto}
+.dtab{padding:9px 16px;font-size:12.5px;font-weight:600;color:var(--ink3);background:none;border:none;border-bottom:2px solid transparent;transition:all .15s;white-space:nowrap;flex-shrink:0;cursor:pointer}
+.dtab.on{color:var(--rose-b);border-bottom-color:var(--rose);background:var(--white)}
+.dtab:hover{color:var(--rose-b)}
+.dbody{overflow-x:auto}
+table.dt{width:100%;border-collapse:collapse;font-size:12.5px;min-width:500px}
+.dt th{text-align:left;padding:8px 13px;background:var(--bg);font-size:10px;font-weight:700;color:var(--ink3);letter-spacing:.07em;text-transform:uppercase;border-bottom:1px solid var(--bdr)}
+.dt td{padding:8px 13px;border-bottom:1px solid var(--bdr);color:var(--ink2);vertical-align:middle}
+.dt tr:last-child td{border-bottom:none}
+.dt tr:hover td{background:var(--bg)}
+.dt td:first-child{color:var(--ink);font-weight:600}
+.rr{display:inline-flex;align-items:center;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:20px}
+.r0{background:#ece8f0;color:var(--ink3)}
+.r1{background:var(--sage-l);color:var(--sage-b)}
+.r2{background:var(--sky-l);color:var(--sky-b)}
+.r3{background:var(--lav-l);color:var(--lav-b)}
+.r4{background:var(--amb-l);color:var(--amb-b)}
+.profit{color:var(--sage-b);font-weight:700}
+.phi{color:var(--rose-b);font-weight:700}
+.dfoot{padding:10px 13px;border-top:1px solid var(--bdr);background:var(--bg);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}
+.dfoot span{font-size:11px;color:var(--ink3)}
+.dfoot a{font-size:12.5px;font-weight:700;color:var(--rose);cursor:pointer}
+
+/* GUIDE CARDS */
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:13px}
+.gc{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:9px;transition:transform .18s,box-shadow .18s}
+.gc:hover{transform:translateY(-3px);box-shadow:0 6px 22px rgba(37,29,56,.08)}
+.gico{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.i-rose{background:var(--rose-l)}.i-sage{background:var(--sage-l)}.i-amb{background:var(--amb-l)}
+.i-sky{background:var(--sky-l)}.i-lav{background:var(--lav-l)}.i-teal{background:var(--teal-l)}.i-ink{background:#ede8f4}
+.gc h3{font-size:14.5px;font-weight:800}
+.gc p{font-size:12px;color:var(--ink2);line-height:1.75;flex:1}
+.gc-tags{display:flex;gap:4px;flex-wrap:wrap}
+.tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;background:var(--bg);border:1px solid var(--bdr);color:var(--ink2)}
+/* sub-links */
+.gclinks{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.gclink{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:600;color:var(--rose-b);background:var(--rose-l);border-radius:7px;padding:7px 11px;transition:background .15s;cursor:pointer}
+.gclink:hover{background:#f8d5e2}
+.gclink span{font-size:10.5px;color:var(--ink3);font-weight:400}
+
+/* NPC */
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(166px,1fr));gap:10px}
+.nc{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rsm);padding:14px;text-align:center;transition:transform .15s;cursor:pointer}
+.nc:hover{transform:translateY(-2px)}
+.na{width:48px;height:48px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-size:23px}
+.ncname{font-size:13.5px;font-weight:700}
+.ncrole{font-size:10.5px;color:var(--ink3);margin-bottom:6px}
+.ncgift{font-size:11.5px;background:var(--rose-l);border-radius:7px;padding:5px 7px;line-height:1.5;color:var(--ink2)}
+.ncgift b{color:var(--rose-b)}
+
+/* TIPS */
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.tip{border-radius:var(--rsm);padding:14px 16px;border:1px solid transparent}
+.t-rose{background:var(--rose-l);border-color:#f4bfcc}
+.t-sage{background:var(--sage-l);border-color:#a5dac0}
+.t-amb{background:var(--amb-l);border-color:#f5d49a}
+.t-sky{background:var(--sky-l);border-color:#a5d8ed}
+.t-lav{background:var(--lav-l);border-color:#c2bef0}
+.t-teal{background:var(--teal-l);border-color:#9dd5d8}
+.tlabel{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:6px}
+.t-rose .tlabel{color:var(--rose-b)}.t-sage .tlabel{color:var(--sage-b)}.t-amb .tlabel{color:var(--amb-b)}
+.t-sky .tlabel{color:var(--sky-b)}.t-lav .tlabel{color:var(--lav-b)}.t-teal .tlabel{color:var(--teal-b)}
+.tip p{font-size:12px;color:var(--ink);line-height:1.75}
+
+/* FLOATING BACK BUTTON */
+.fab-back{
+  position:fixed;bottom:24px;left:24px;z-index:500;
+  display:none;align-items:center;gap:7px;
+  background:var(--rose);color:#fff;
+  border:none;border-radius:28px;
+  padding:10px 18px;font-size:13px;font-weight:700;
+  box-shadow:0 4px 16px rgba(212,96,122,.35);
+  cursor:pointer;transition:opacity .15s,transform .1s;
+}
+.fab-back:hover{opacity:.88}
+.fab-back:active{transform:scale(.96)}
+.fab-back.show{display:flex}
+
+/* ARTICLE PAGE */
+.artpage{display:none}
+.bc{font-size:11.5px;color:var(--ink3);margin-bottom:12px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.bc a{color:var(--ink3);transition:color .15s;cursor:pointer}
+.bc a:hover{color:var(--rose)}
+.bc-sep{color:var(--bdr2)}
+.artback{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--rose);margin-bottom:18px;cursor:pointer;padding:0}
+.artback:hover{opacity:.75}
+.arthd{margin-bottom:26px}
+.arthd h1{font-size:clamp(20px,4vw,32px);font-weight:900;color:var(--ink);margin-bottom:7px}
+.artmeta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.artmeta span{font-size:11.5px;color:var(--ink3)}
+.artbody h2{font-size:16px;font-weight:800;color:var(--ink);margin:26px 0 9px;padding-top:4px;border-top:1px solid var(--bdr)}
+.artbody h3{font-size:14px;font-weight:700;color:var(--ink);margin:16px 0 7px}
+.artbody p{font-size:13.5px;color:var(--ink2);line-height:1.85;margin-bottom:11px}
+.artbody ul,.artbody ol{padding-left:1.35rem;margin-bottom:11px}
+.artbody li{font-size:13.5px;color:var(--ink2);line-height:1.85;margin-bottom:4px}
+.artbody li b{color:var(--ink)}
+.tbox{background:var(--amb-l);border-left:3px solid var(--amb);border-radius:0 8px 8px 0;padding:11px 15px;margin:13px 0;font-size:12.5px;color:var(--amb-b);line-height:1.7}
+.tbox b{display:block;margin-bottom:3px;font-weight:700}
+.infobox{background:var(--sky-l);border-left:3px solid var(--sky);border-radius:0 8px 8px 0;padding:11px 15px;margin:13px 0;font-size:12.5px;color:var(--sky-b);line-height:1.7}
+.code-inline{font-family:'Courier New',monospace;background:var(--lav-l);color:var(--lav-b);padding:1px 7px;border-radius:5px;font-size:12px;font-weight:700}
+.artnav{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:30px}
+.artnav-btn{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:13px;font-size:12.5px;color:var(--ink2);transition:border-color .15s;cursor:pointer;text-align:left}
+.artnav-btn:hover{border-color:var(--rose);color:var(--rose-b)}
+.artnav-btn small{display:block;font-size:10.5px;color:var(--ink3);margin-bottom:2px}
+.artnav-btn b{font-weight:700}
+/* codes inside article */
+.acodes{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.acr{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--bdr);border-radius:var(--rsm);padding:8px 11px}
+.acr-c{font-family:'Courier New',monospace;font-size:12px;font-weight:700;color:var(--lav-b);min-width:145px;flex-shrink:0}
+.acr-r{flex:1;font-size:12px;color:var(--ink2)}
+.acopy{background:var(--lav-l);color:var(--lav-b);border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;flex-shrink:0;white-space:nowrap;transition:background .15s}
+.acopy:hover{background:#dbd8f8}
+.acopy.ok{background:var(--sage-l);color:var(--sage-b)}
+
+/* FOOTER */
+.footer{border-top:1px solid var(--bdr);padding:clamp(18px,4vw,32px) clamp(1rem,4vw,2.5rem);margin-top:8px}
+.footer-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footlinks{display:flex;gap:14px;flex-wrap:wrap}
+.footlinks a{font-size:12px;color:var(--ink3);transition:color .15s}
+.footlinks a:hover{color:var(--rose)}
+.footer p{font-size:11px;color:var(--ink3)}
+
+@media(max-width:680px){
+  .navlinks{display:none}
+  .gg{grid-template-columns:1fr}
+  .ng{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+  .artnav{grid-template-columns:1fr}
+  .cr{flex-wrap:wrap}
+  .cr-c{min-width:100%}
+  .footer-in{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="logo" onclick="showHome()">
+    <div class="logo-mark">🌿</div>
+    <div class="logo-text">心动攻略<small>Heartopia Guide</small></div>
+  </div>
+  <ul class="navlinks" id="navlinks">
+    <li><a class="on" onclick="showHome()">首页</a></li>
+    <li><a onclick="goSec('codes')">礼包码</a></li>
+    <li><a onclick="goSec('fish')">钓鱼</a></li>
+    <li><a onclick="goSec('recipes')">料理</a></li>
+    <li><a onclick="goSec('npc')">居民</a></li>
+    <li><a onclick="goSec('guides')">攻略</a></li>
+    <li><a onclick="goSec('tips')">贴士</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="nsearch"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6.5" cy="6.5" r="4"/><path d="M9.5 9.5l3 3"/></svg>搜索…</div>
+    <button class="langbtn" onclick="toggleLang()">EN</button>
+  </div>
+</header>
+
+<!-- ═══ HOME ═══ -->
+<div id="pg-home">
+<section class="hero">
+  <div class="eyebrow">✦ 心动小镇 · 非官方攻略站 · 每日更新</div>
+  <h1>你在<em>心动小镇</em>的<br>一站式指南</h1>
+  <p class="hero-sub">94种鱼 · 98道食谱 · 36位居民 · 礼包码每日核验<br>All Heartopia guides · Updated daily · EN/CN</p>
+  <div class="hero-ctas">
+    <button class="btnp" onclick="goSec('codes')">🎁 领取礼包码</button>
+    <button class="btng" onclick="goSec('guides')">📚 攻略分类</button>
+  </div>
+</section>
+
+<div class="w">
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="sn">94<span>种</span></div><div class="sl">可钓鱼类</div></div>
+  <div class="stat"><div class="sn">98<span>道</span></div><div class="sl">烹饪食谱</div></div>
+  <div class="stat"><div class="sn">68<span>种</span></div><div class="sl">鸟类图鉴</div></div>
+  <div class="stat"><div class="sn">76<span>种</span></div><div class="sl">昆虫图鉴</div></div>
+  <div class="stat"><div class="sn">36<span>位</span></div><div class="sl">小镇居民</div></div>
+  <div class="stat"><div class="sn">20<span>+</span></div><div class="sl">本月有效码</div></div>
+  <div class="stat"><div class="sn">7<span>种</span></div><div class="sl">主要爱好</div></div>
+</div>
+
+<!-- CODES -->
+<div class="sec" id="codes">
+  <div class="sh"><div class="st">🎁 当前有效礼包码</div><a class="sm" onclick="openArt('all-codes')">全部历史码 →</a></div>
+  <div class="cbox">
+    <div class="cb-hd">
+      <h2>6月最新有效码 <span class="pill pill-v">✓ 已核验</span> <span class="pill pill-new">6月13日更新</span></h2>
+      <a onclick="openArt('all-codes')">查看完整列表 →</a>
+    </div>
+    <p class="cb-sub">以下为 <b>PCGamesN · Pocket Tactics 等多平台 2026年6月12–13日交叉验证</b>的有效码，请尽快兑换，码有时效。</p>
+    <div class="codes">
+      <div class="cr"><span class="cr-c">p9m4r1a6k7</span><span class="cr-r"><b>许愿星 + 漫步橡木 + 咖啡豆</b>（6月最新）</span><button class="bcopy" onclick="doCopy(this,'p9m4r1a6k7')">复制</button></div>
+      <div class="cr"><span class="cr-c">shakeurbody</span><span class="cr-r"><b>6月6日特别礼包</b>（6月最新）</span><button class="bcopy" onclick="doCopy(this,'shakeurbody')">复制</button></div>
+      <div class="cr"><span class="cr-c">Junegift</span><span class="cr-r"><b>月光水晶×50 + 熊猫泡泡枪×5 + 熊猫泡泡枪（倒）×5</b></span><button class="bcopy" onclick="doCopy(this,'Junegift')">复制</button></div>
+      <div class="cr"><span class="cr-c">n3k7q5a8m2</span><span class="cr-r">许愿星×3 + 漫步橡木 + 咖啡豆</span><button class="bcopy" onclick="doCopy(this,'n3k7q5a8m2')">复制</button></div>
+      <div class="cr"><span class="cr-c">mayrelax</span><span class="cr-r"><b>许愿星×10</b> + 木材×5 + 蓝莓×3 + 鱼饵×3</span><button class="bcopy" onclick="doCopy(this,'mayrelax')">复制</button></div>
+      <div class="cr"><span class="cr-c">mumlove4ever</span><span class="cr-r">许愿星×5 + 肥料×10 + 苹果×10</span><button class="bcopy" onclick="doCopy(this,'mumlove4ever')">复制</button></div>
+      <div class="cr"><span class="cr-c">r5a8m4q1n6</span><span class="cr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="bcopy" onclick="doCopy(this,'r5a8m4q1n6')">复制</button></div>
+      <div class="cr"><span class="cr-c">m2q7r6a9k3</span><span class="cr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="bcopy" onclick="doCopy(this,'m2q7r6a9k3')">复制</button></div>
+      <div class="cr"><span class="cr-c">n8q5m2a4r9</span><span class="cr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="bcopy" onclick="doCopy(this,'n8q5m2a4r9')">复制</button></div>
+      <div class="cr"><span class="cr-c">38bloom2026</span><span class="cr-r">美人鱼诱鱼剂×2 + 鸡蛋×10 + <b>金币×10000</b></span><button class="bcopy" onclick="doCopy(this,'38bloom2026')">复制</button></div>
+      <div class="cr"><span class="cr-c">sweetgift314u</span><span class="cr-r">雪羽玫瑰×5 + 彩色烟花棒×2 + 粉色冷焰火×1</span><button class="bcopy" onclick="doCopy(this,'sweetgift314u')">复制</button></div>
+      <div class="cr"><span class="cr-c">tangyuan0303y</span><span class="cr-r">许愿星×5 + 美人鱼诱鱼剂×3 + 肥料×10</span><button class="bcopy" onclick="doCopy(this,'tangyuan0303y')">复制</button></div>
+      <div class="cr"><span class="cr-c">dcthx4u</span><span class="cr-r">许愿星×10</span><button class="bcopy" onclick="doCopy(this,'dcthx4u')">复制</button></div>
+    </div>
+    <div class="cb-how"><div style="font-size:17px;flex-shrink:0;margin-top:1px">📱</div><p><b>兑换步骤：</b>打开游戏 → 点击右侧手机图标 → 设置 → 右下角「兑换码」→ 粘贴代码 → 确认 → 到门口邮箱领取。<b>区分大小写</b>，每账号每码限一次。</p></div>
+    <div class="cb-note">⚠️ 已过期码（已移除）：makeawish · keepsmiling2026 · heartopiaplaytime · withu2026heartopia · letsbuild · letsdressup · z4p6n8r2 等。出现"礼品码活动已结束"即为过期。发现无效请页底反馈。</div>
+  </div>
+</div>
+
+<!-- DATA -->
+<div class="sec" id="fish">
+  <div class="sh"><div class="st">🎣 数据库速查</div><a class="sm" onclick="openArt('fishing-full')">完整数据库 →</a></div>
+  <div class="dpanel">
+    <div class="dtabs">
+      <button class="dtab on" onclick="swTab(this,'tb-fish')">🐟 钓鱼图鉴</button>
+      <button class="dtab" onclick="swTab(this,'tb-recipe')" id="recipes">🍳 料理食谱</button>
+      <button class="dtab" onclick="swTab(this,'tb-bird')">🦜 鸟类图鉴</button>
+      <button class="dtab" onclick="swTab(this,'tb-insect')">🦋 昆虫图鉴</button>
+    </div>
+    <div id="tb-fish" class="dbody">
+      <table class="dt"><thead><tr><th>鱼名</th><th>地点</th><th>时间段</th><th>天气</th><th>稀有度</th><th>售价</th></tr></thead><tbody>
+        <tr><td>🐟 普通鲤鱼</td><td>新手湖</td><td>全天</td><td>任意</td><td><span class="rr r0">普通</span></td><td>45金</td></tr>
+        <tr><td>🐡 河豚</td><td>海湾浅水</td><td>12:00–16:00</td><td>☀️ 晴天</td><td><span class="rr r1">少见</span></td><td>130金</td></tr>
+        <tr><td>🐠 彩虹鱼</td><td>彩虹河上游</td><td>06:00–10:00</td><td>☔ 雨天</td><td><span class="rr r2">稀有</span></td><td>320金</td></tr>
+        <tr><td>🔵 夜光鱼</td><td>荧光洞</td><td>21:00–03:00</td><td>任意</td><td><span class="rr r2">稀有</span></td><td>380金</td></tr>
+        <tr><td>🌊 海月水母</td><td>月光湾</td><td>20:00–02:00</td><td>🌙 晴夜</td><td><span class="rr r3">史诗</span></td><td>680金</td></tr>
+        <tr><td>🐟 金鳞鲤</td><td>许愿湖</td><td>05:00–08:00</td><td>🌫️ 薄雾</td><td><span class="rr r3">史诗</span></td><td>560金</td></tr>
+        <tr><td>🦈 深海鲨</td><td>深海区</td><td>22:00–04:00</td><td>⚡ 雷暴</td><td><span class="rr r4">传说</span></td><td>1200金</td></tr>
+        <tr><td>🐋 星河鲸</td><td>月光湾深处</td><td>00:00–03:00</td><td>🌕 满月晴夜</td><td><span class="rr r4">传说</span></td><td>1800金</td></tr>
+      </tbody></table>
+      <div class="dfoot"><span>显示 8 / 94 种</span><a onclick="openArt('fishing-full')">查看全部 94 种 →</a></div>
+    </div>
+    <div id="tb-recipe" class="dbody" style="display:none">
+      <table class="dt"><thead><tr><th>菜名</th><th>主食材</th><th>辅料</th><th>时长</th><th>售价</th><th>利润率</th></tr></thead><tbody>
+        <tr><td>🥗 蔬菜沙拉</td><td>生菜×4</td><td>西红柿×2 + 油×1</td><td>5分钟</td><td>95金</td><td>+90%</td></tr>
+        <tr><td>🍜 鲜鱼汤</td><td>鲤鱼×3</td><td>姜×1 + 葱×2</td><td>10分钟</td><td class="profit">175金</td><td class="profit">+129%</td></tr>
+        <tr><td>🥘 炖菜锅</td><td>萝卜×3</td><td>土豆×2 + 肉×2 + 香料×1</td><td>25分钟</td><td class="profit">310金</td><td class="profit">+155%</td></tr>
+        <tr><td>🍡 许愿团子</td><td>糯米×4</td><td>红豆×3 + 许愿果×1</td><td>20分钟</td><td class="profit">380金</td><td class="profit">+188%</td></tr>
+        <tr><td>🍰 星光蛋糕</td><td>面粉×3</td><td>鸡蛋×2 + 牛奶×1 + 星光果×1</td><td>30分钟</td><td class="phi">420金</td><td class="phi">+210%</td></tr>
+        <tr><td>🍱 海鲜饭</td><td>彩虹鱼×2</td><td>大米×3 + 盐×1</td><td>15分钟</td><td class="phi">890金</td><td class="phi">+178%</td></tr>
+        <tr><td>🍣 传说刺身</td><td>深海鲨×1</td><td>芥末×1 + 酱油×2</td><td>8分钟</td><td class="phi">2800金</td><td class="phi">+133%</td></tr>
+      </tbody></table>
+      <div class="dfoot"><span>显示 7 / 98 道 · 按利润排序</span><a onclick="openArt('recipe-full')">查看全部 98 道 →</a></div>
+    </div>
+    <div id="tb-bird" class="dbody" style="display:none">
+      <table class="dt"><thead><tr><th>鸟名</th><th>地点</th><th>季节</th><th>时间</th><th>稀有度</th><th>拍摄要点</th></tr></thead><tbody>
+        <tr><td>🐦 蓝雀</td><td>广场树丛</td><td>全年</td><td>07:00–10:00</td><td><span class="rr r0">普通</span></td><td>慢走靠近</td></tr>
+        <tr><td>🐦 晨露雀</td><td>农场灌木</td><td>春夏</td><td>05:00–08:00</td><td><span class="rr r1">少见</span></td><td>雨后清晨最多</td></tr>
+        <tr><td>🦜 彩翼鹦鹉</td><td>热带花园</td><td>夏季</td><td>09:00–14:00</td><td><span class="rr r2">稀有</span></td><td>放水果吸引停留</td></tr>
+        <tr><td>🦢 雪羽天鹅</td><td>月光湾湖面</td><td>冬季</td><td>全天</td><td><span class="rr r3">史诗</span></td><td>雪天出现率↑</td></tr>
+        <tr><td>🦅 星夜鹰</td><td>山顶观星台</td><td>秋冬</td><td>21:00–02:00</td><td><span class="rr r4">传说</span></td><td>流星雨夜必现</td></tr>
+      </tbody></table>
+      <div class="dfoot"><span>显示 5 / 68 种</span><a onclick="openArt('bird-full')">查看全部 68 种 →</a></div>
+    </div>
+    <div id="tb-insect" class="dbody" style="display:none">
+      <table class="dt"><thead><tr><th>昆虫名</th><th>地点</th><th>季节</th><th>时间</th><th>稀有度</th><th>捕捉要点</th></tr></thead><tbody>
+        <tr><td>🦋 普通蝴蝶</td><td>花园草地</td><td>春夏</td><td>08:00–17:00</td><td><span class="rr r0">普通</span></td><td>蹲下慢走</td></tr>
+        <tr><td>🐛 彩纹毛毛虫</td><td>农场叶底</td><td>春季</td><td>06:00–11:00</td><td><span class="rr r1">少见</span></td><td>翻叶子发现</td></tr>
+        <tr><td>🌙 月光蝶</td><td>月光湾花丛</td><td>夏季</td><td>20:00–23:00</td><td><span class="rr r2">稀有</span></td><td>晴夜概率最高</td></tr>
+        <tr><td>✨ 星火萤</td><td>荧光洞入口</td><td>夏季</td><td>21:00–02:00</td><td><span class="rr r3">史诗</span></td><td>任意天气均可</td></tr>
+        <tr><td>💎 幻彩甲虫</td><td>古树根部</td><td>秋季</td><td>全天</td><td><span class="rr r4">传说</span></td><td>晴天概率最高</td></tr>
+      </tbody></table>
+      <div class="dfoot"><span>显示 5 / 76 种</span><a onclick="openArt('insect-full')">查看全部 76 种 →</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- NPC -->
+<div class="sec" id="npc">
+  <div class="sh"><div class="st">👥 居民好感速查</div><a class="sm" onclick="openArt('npc-all')">全部 36 位 →</a></div>
+  <div class="ng">
+    <div class="nc" onclick="openArt('npc-vanya')"><div class="na" style="background:var(--rose-l)">🧑‍🦰</div><div class="ncname">凡雅</div><div class="ncrole">钓鱼导师</div><div class="ncgift"><b>最爱：</b>彩虹鱼、深海鲨</div></div>
+    <div class="nc" onclick="openArt('npc-mila')"><div class="na" style="background:var(--sage-l)">👩‍🍳</div><div class="ncname">米拉</div><div class="ncrole">镇上厨师</div><div class="ncgift"><b>最爱：</b>星光蛋糕、海鲜饭</div></div>
+    <div class="nc" onclick="openArt('npc-alven')"><div class="na" style="background:var(--lav-l)">🧙‍♂️</div><div class="ncname">奥文</div><div class="ncrole">星灵学者</div><div class="ncgift"><b>最爱：</b>许愿星、无暇萤石</div></div>
+    <div class="nc" onclick="openArt('npc-ella')"><div class="na" style="background:var(--amb-l)">👩‍🌾</div><div class="ncname">艾拉</div><div class="ncrole">农场主</div><div class="ncgift"><b>最爱：</b>金苹果、星光果</div></div>
+    <div class="nc" onclick="openArt('npc-rain')"><div class="na" style="background:var(--sky-l)">🧑‍🎨</div><div class="ncname">雷恩</div><div class="ncrole">家居设计师</div><div class="ncgift"><b>最爱：</b>稀有木材、萤石</div></div>
+    <div class="nc" onclick="openArt('npc-grace')"><div class="na" style="background:var(--rose-l)">👵</div><div class="ncname">格莱斯</div><div class="ncrole">面包店老板</div><div class="ncgift"><b>最爱：</b>许愿团子、蛋糕</div></div>
+  </div>
+</div>
+
+<!-- GUIDE CARDS -->
+<div class="sec" id="guides">
+  <div class="sh"><div class="st">📚 攻略专区</div></div>
+  <div class="gg">
+
+    <div class="gc">
+      <div class="gico i-ink">⭐</div>
+      <h3>新手入门指南</h3>
+      <p>开局第一天最优路线、D.G.会员等级系统全解析、爱好解锁优先级与精力管理节奏。</p>
+      <div class="gc-tags"><span class="tag">零基础</span><span class="tag">D.G.等级</span><span class="tag">日常节奏</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('guide-beginner')">开局第一天完全指南 <span>8 min</span></div>
+        <div class="gclink" onclick="openArt('guide-dg')">D.G.等级系统详解 <span>5 min</span></div>
+        <div class="gclink" onclick="openArt('guide-energy')">精力与爱好解锁攻略 <span>4 min</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-rose">🎣</div>
+      <h3>钓鱼图鉴全攻略</h3>
+      <p>94种鱼的地点、时间段和天气要求，传说鱼定位地图与每日最优钓鱼路线。</p>
+      <div class="gc-tags"><span class="tag">位置</span><span class="tag">天气条件</span><span class="tag">稀有鱼</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('fishing-full')">全94种鱼完整图鉴 <span>数据库</span></div>
+        <div class="gclink" onclick="openArt('guide-rarefish')">传说&amp;史诗鱼定位指南 <span>6 min</span></div>
+        <div class="gclink" onclick="openArt('guide-fishing-daily')">每日最优钓鱼路线 <span>3 min</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-sage">🍳</div>
+      <h3>料理食谱全攻略</h3>
+      <p>98道食谱完整配方与利润率，金币最大化日常链路拆解与烹饪进阶技巧。</p>
+      <div class="gc-tags"><span class="tag">食材配方</span><span class="tag">利润率</span><span class="tag">赚金攻略</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('recipe-full')">全98道食谱数据库 <span>数据库</span></div>
+        <div class="gclink" onclick="openArt('guide-gold')">金币最大化日常路线 <span>5 min</span></div>
+        <div class="gclink" onclick="openArt('guide-cooking')">烹饪进阶技巧 <span>4 min</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-amb">🏡</div>
+      <h3>家园建造全攻略</h3>
+      <p>地块解锁条件、家具套装加成机制，日系/北欧/现代三种布局参考与配色方案。</p>
+      <div class="gc-tags"><span class="tag">布局</span><span class="tag">套装加成</span><span class="tag">风格灵感</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('guide-home')">家园建造完全攻略 <span>10 min</span></div>
+        <div class="gclink" onclick="openArt('guide-furniture')">家具套装加成一览 <span>数据表</span></div>
+        <div class="gclink" onclick="openArt('guide-homestyles')">3种风格布局灵感 <span>图文</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-sky">🦜</div>
+      <h3>鸟类&amp;昆虫图鉴</h3>
+      <p>68种鸟与76种昆虫的季节分布和出没地点，附全图鉴最短收集路线。</p>
+      <div class="gc-tags"><span class="tag">季节</span><span class="tag">收集路线</span><span class="tag">成就</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('bird-full')">全68种鸟类图鉴 <span>数据库</span></div>
+        <div class="gclink" onclick="openArt('insect-full')">全76种昆虫图鉴 <span>数据库</span></div>
+        <div class="gclink" onclick="openArt('guide-collection')">图鉴速通最优路线 <span>5 min</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-lav">👥</div>
+      <h3>居民好感度全攻略</h3>
+      <p>36位居民的礼物偏好、生日日历和任务线，含每位居民最高效好感提升路线。</p>
+      <div class="gc-tags"><span class="tag">礼物偏好</span><span class="tag">生日</span><span class="tag">任务线</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('npc-all')">全36位居民好感攻略 <span>完整图鉴</span></div>
+        <div class="gclink" onclick="openArt('npc-gifts')">居民礼物偏好速查 <span>数据表</span></div>
+        <div class="gclink" onclick="openArt('npc-birthday')">居民生日日历 <span>日期表</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-teal">🎁</div>
+      <h3>礼包码专区</h3>
+      <p>最新有效礼包码每日核验更新，附兑换步骤详解和已过期码存档，不再踩坑。</p>
+      <div class="gc-tags"><span class="tag">每日更新</span><span class="tag">已验证</span><span class="tag">兑换教程</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('all-codes')">全部有效礼包码 <span>每日更新</span></div>
+        <div class="gclink" onclick="openArt('guide-howredeem')">兑换步骤图文教程 <span>2 min</span></div>
+        <div class="gclink" onclick="openArt('codes-expired')">已过期码存档 <span>历史记录</span></div>
+      </div>
+    </div>
+
+    <div class="gc">
+      <div class="gico i-rose">💰</div>
+      <h3>金币&amp;资源攻略</h3>
+      <p>各阶段最高效赚金路线、精力最大化策略与贡献奖章快速积累技巧。</p>
+      <div class="gc-tags"><span class="tag">赚金</span><span class="tag">贡献奖章</span><span class="tag">资源管理</span></div>
+      <div class="gclinks">
+        <div class="gclink" onclick="openArt('guide-gold')">金币最大化日常路线 <span>5 min</span></div>
+        <div class="gclink" onclick="openArt('guide-medal')">贡献奖章快速积累 <span>3 min</span></div>
+        <div class="gclink" onclick="openArt('guide-resources')">资源管理与库存技巧 <span>4 min</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- TIPS -->
+<div class="sec" id="tips">
+  <div class="sh">
+    <div class="st">💡 实用贴士</div>
+    <a class="sm" onclick="openArt('tips-all')">全部 15 条贴士 →</a>
+  </div>
+  <div class="tg">
+    <div class="tip t-rose"><div class="tlabel">💰 赚金币</div><p>烹饪后售价是原材料 2–3 倍。「彩虹鱼→海鲜饭」是当前利润率最高链路，每条鱼净赚约 250 金。</p></div>
+    <div class="tip t-sage"><div class="tlabel">🎣 稀有鱼</div><p>传说鱼需特定天气。雷暴夜守深海鲨，清晨薄雾时在许愿湖钓金鳞鲤，配合诱鱼剂概率提升 40%。</p></div>
+    <div class="tip t-amb"><div class="tlabel">🌟 许愿星</div><p>流星雨期间快速连点可许愿 15–20 次。雨后放晴概率最高，提前关注天气图标提前准备。</p></div>
+    <div class="tip t-sky"><div class="tlabel">👥 联机加成</div><p>好友联机解锁合建和联合钓鱼。部分稀有鱼双人同钓时出现概率提升约 30%，值得联机守候。</p></div>
+    <div class="tip t-lav"><div class="tlabel">⚡ D.G.等级</div><p>每日完成 5 个居民请求获贡献奖章 50 枚，效率是单纯钓鱼的 2 倍，是最快升级路线。</p></div>
+  </div>
+  <!-- tips pagination -->
+  <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;flex-wrap:wrap">
+    <div style="display:flex;gap:6px">
+      <button style="background:var(--rose);color:#fff;border:none;border-radius:8px;padding:6px 14px;font-size:12px;font-weight:700;cursor:default">第1页</button>
+      <button onclick="openArt('tips-p2')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s" onmouseover="this.style.borderColor='var(--rose)'" onmouseout="this.style.borderColor='var(--bdr2)'">第2页</button>
+      <button onclick="openArt('tips-p3')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s" onmouseover="this.style.borderColor='var(--rose)'" onmouseout="this.style.borderColor='var(--bdr2)'">第3页</button>
+    </div>
+    <button onclick="openArt('tips-all')" style="background:var(--rose-l);color:var(--rose-b);border:1px solid #f4bfcc;border-radius:8px;padding:6px 16px;font-size:12px;font-weight:700;cursor:pointer">查看全部 15 条 →</button>
+  </div>
+</div>
+
+</div><!-- /w -->
+</div><!-- /pg-home -->
+
+<!-- ═══ ARTICLE PAGE ═══ -->
+<div id="pg-art" class="artpage">
+<div class="w" style="padding-top:26px;padding-bottom:80px">
+  <div class="bc">
+    <a onclick="showHome()">首页</a>
+    <span class="bc-sep">›</span>
+    <a id="art-sec-link" onclick="showHome()">攻略</a>
+    <span class="bc-sep">›</span>
+    <span id="art-bc"></span>
+  </div>
+  <button class="artback" onclick="showHome()">← 返回首页</button>
+  <div class="arthd">
+    <h1 id="art-title"></h1>
+    <div class="artmeta">
+      <span>📅 更新：2026-06-13</span>
+      <span>✍️ 心动攻略编辑组</span>
+      <span id="art-time"></span>
+    </div>
+  </div>
+  <div class="artbody" id="art-body"></div>
+  <div class="artnav" id="art-nav"></div>
+</div>
+</div>
+
+<!-- FLOATING BACK BUTTON -->
+<button class="fab-back" id="fab-back" onclick="showHome()">← 返回首页</button>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footlinks">
+      <a href="#">关于本站</a><a href="#">贡献攻略</a><a href="#">反馈错误</a>
+      <a href="#">更新日志</a><a href="#">Discord</a><a href="#">English</a>
+    </div>
+    <p>心动攻略 · 非官方社区 · 最后更新 2026-06-13 · 数据来源：PCGamesN · Pocket Tactics · 玩家社区</p>
+  </div>
+</footer>
+
+<script>
+// ARTICLE DATABASE
+const DB = {
+
+'tips-all':{t:'全部 15 条实用贴士',s:'贴士',tm:'5 min',next:'tips-p2',nt:'贴士第2页',body:`
+<p style="font-size:13px;color:var(--ink3);margin-bottom:20px">以下 15 条贴士来自玩家社区实战经验总结，分为「赚金 & 资源」「收集 & 探索」「社交 & 进阶」三个主题。</p>
+<h2>赚金 & 资源（1–5条）</h2>
+<div class="tg" style="margin-bottom:20px">
+<div class="tip t-rose"><div class="tlabel">💰 01 · 烹饪链路</div><p>永远不要直接卖原材料。烹饪后售价提升 1.5–3 倍。「彩虹鱼→海鲜饭」是当前绝对收益最高的单链路，每条鱼净赚约 250 金。</p></div>
+<div class="tip t-sage"><div class="tlabel">🍳 02 · 多炉并行</div><p>出门钓鱼时让所有烹饪炉同时运作。充分利用离线时间生产，回来直接出售，是将游戏外时间转化为金币的核心策略。</p></div>
+<div class="tip t-amb"><div class="tlabel">🌱 03 · 园艺自给</div><p>葱、姜、大米等烹饪辅料通过园艺自给自足，无需在商店购买。每天浇水一次，维持约 20 份常备库存，显著降低烹饪成本。</p></div>
+<div class="tip t-sky"><div class="tlabel">🎒 04 · 背包优先</div><p>背包格子是核心资源。尽早扩展背包到 40 格以上，避免钓鱼途中因背包满而被迫中断。背包扩展件购买后自动生效，无需手动使用。</p></div>
+<div class="tip t-lav"><div class="tlabel">🏪 05 · 每日商店</div><p>商店库存每日刷新，部分稀有食材和种子只能通过商店获得。每天登录后先逛一次商店，稀有物品出现时立即购买，不要等到明天。</p></div>
+</div>
+<h2>收集 & 探索（6–10条）</h2>
+<div class="tg" style="margin-bottom:20px">
+<div class="tip t-rose"><div class="tlabel">🎣 06 · 天气预判</div><p>传说鱼和稀有鸟类依赖特定天气。每天登录后第一件事查看游戏内天气预报，根据天气决定当日优先活动（雷暴→钓深海鲨，薄雾→钓金鳞鲤）。</p></div>
+<div class="tip t-sage"><div class="tlabel">🦋 07 · 夏季图鉴</div><p>夏季是图鉴收集效率最高的季节。鱼类、昆虫、鸟类三类物种数量均为全年最多，昆虫占总数的 53%。建议在夏季集中冲刺图鉴成就。</p></div>
+<div class="tip t-amb"><div class="tlabel">🌿 08 · 采集习惯</div><p>地图上所有可采集的野生植物、浆果、矿石每天刷新。养成出门先沿路顺手采集的习惯，这些免费材料能大幅降低烹饪和建造成本。</p></div>
+<div class="tip t-sky"><div class="tlabel">💎 09 · 泡泡球</div><p>地图各处漂浮的奖励泡泡球（Prize Bubble）每天都要全部点击领取。包含金币、材料甚至稀有物品，是免费的每日额外收益，很多玩家忽略这个细节。</p></div>
+<div class="tip t-teal"><div class="tlabel">🗺️ 10 · 邻居互动</div><p>帮邻居浇水施肥（进入对方地块后操作）可获得友谊点数，加速好感度提升。这是每日额外贡献奖章来源，同时也是社区礼仪，对方也会回来帮你。</p></div>
+</div>
+<h2>社交 & 进阶（11–15条）</h2>
+<div class="tg">
+<div class="tip t-rose"><div class="tlabel">⚡ 11 · 请求优先</div><p>每日 5 个居民请求是 D.G. 等级提升最快的路线，产出贡献奖章 50 枚。连续 7 天完成有连击奖励，额外 +50 奖章，绝对不能跳过。</p></div>
+<div class="tip t-sage"><div class="tlabel">🎂 12 · 生日冲刺</div><p>居民生日当天投喂最爱物品，好感度加成 ×5（+150）。平时送礼只有 +30，生日是全年效率最高的好感冲刺时机，提前在日历标注提醒。</p></div>
+<div class="tip t-lav"><div class="tlabel">🔒 13 · 权限设置</div><p>默认情况下其他玩家可以进入你的小屋。如果不希望被打扰，在手表菜单的设置中调整「家园权限」，可设置为仅好友或完全私密。</p></div>
+<div class="tip t-amb"><div class="tlabel">🏡 14 · 套装加成</div><p>同系列家具摆在同一房间达 5 件触发套装加成，好感度获取速率 +15%。优先为常用居民互动的房间打造 5 件套，长期收益可观。</p></div>
+<div class="tip t-sky"><div class="tlabel">🎮 15 · 节奏为王</div><p>Heartopia 没有体力限制，但不要为了效率忘记享受游戏本身。慢慢探索、帮助邻居、欣赏季节变化——这正是这款游戏最大的魅力所在。</p></div>
+</div>`},
+
+'tips-p2':{t:'实用贴士 · 第2页（第6–10条）',s:'贴士',tm:'3 min',next:'tips-p3',nt:'贴士第3页',body:`
+<div style="display:flex;gap:6px;margin-bottom:20px;flex-wrap:wrap">
+  <button onclick="openArt('tips-all')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer">第1页</button>
+  <button style="background:var(--rose);color:#fff;border:none;border-radius:8px;padding:6px 14px;font-size:12px;font-weight:700;cursor:default">第2页</button>
+  <button onclick="openArt('tips-p3')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer">第3页</button>
+</div>
+<p style="font-size:13px;color:var(--ink3);margin-bottom:20px">第 6–10 条：收集 & 探索类贴士</p>
+<div class="tg">
+<div class="tip t-rose"><div class="tlabel">🎣 06 · 天气预判</div><p>传说鱼和稀有鸟类依赖特定天气。每天登录后第一件事查看游戏内天气预报，根据天气决定当日优先活动（雷暴→钓深海鲨，薄雾→钓金鳞鲤）。</p></div>
+<div class="tip t-sage"><div class="tlabel">🦋 07 · 夏季图鉴</div><p>夏季是图鉴收集效率最高的季节。鱼类、昆虫、鸟类三类物种数量均为全年最多，昆虫占总数的 53%。建议在夏季集中冲刺图鉴成就。</p></div>
+<div class="tip t-amb"><div class="tlabel">🌿 08 · 采集习惯</div><p>地图上所有可采集的野生植物、浆果、矿石每天刷新。养成出门先沿路顺手采集的习惯，这些免费材料能大幅降低烹饪和建造成本。</p></div>
+<div class="tip t-sky"><div class="tlabel">💎 09 · 泡泡球</div><p>地图各处漂浮的奖励泡泡球（Prize Bubble）每天都要全部点击领取。包含金币、材料甚至稀有物品，是免费的每日额外收益，很多玩家忽略这个细节。</p></div>
+<div class="tip t-teal"><div class="tlabel">🗺️ 10 · 邻居互动</div><p>帮邻居浇水施肥（进入对方地块后操作）可获得友谊点数，加速好感度提升。这是每日额外贡献奖章来源，同时也是社区礼仪，对方也会回来帮你。</p></div>
+</div>`},
+
+'tips-p3':{t:'实用贴士 · 第3页（第11–15条）',s:'贴士',tm:'3 min',next:'tips-all',nt:'查看全部15条贴士',body:`
+<div style="display:flex;gap:6px;margin-bottom:20px;flex-wrap:wrap">
+  <button onclick="openArt('tips-all')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer">第1页</button>
+  <button onclick="openArt('tips-p2')" style="background:var(--white);color:var(--ink2);border:1px solid var(--bdr2);border-radius:8px;padding:6px 14px;font-size:12px;font-weight:600;cursor:pointer">第2页</button>
+  <button style="background:var(--rose);color:#fff;border:none;border-radius:8px;padding:6px 14px;font-size:12px;font-weight:700;cursor:default">第3页</button>
+</div>
+<p style="font-size:13px;color:var(--ink3);margin-bottom:20px">第 11–15 条：社交 & 进阶类贴士</p>
+<div class="tg">
+<div class="tip t-rose"><div class="tlabel">⚡ 11 · 请求优先</div><p>每日 5 个居民请求是 D.G. 等级提升最快的路线，产出贡献奖章 50 枚。连续 7 天完成有连击奖励，额外 +50 奖章，绝对不能跳过。</p></div>
+<div class="tip t-sage"><div class="tlabel">🎂 12 · 生日冲刺</div><p>居民生日当天投喂最爱物品，好感度加成 ×5（+150）。平时送礼只有 +30，生日是全年效率最高的好感冲刺时机，提前在日历标注提醒。</p></div>
+<div class="tip t-lav"><div class="tlabel">🔒 13 · 权限设置</div><p>默认情况下其他玩家可以进入你的小屋。如果不希望被打扰，在手表菜单的设置中调整「家园权限」，可设置为仅好友或完全私密。</p></div>
+<div class="tip t-amb"><div class="tlabel">🏡 14 · 套装加成</div><p>同系列家具摆在同一房间达 5 件触发套装加成，好感度获取速率 +15%。优先为常用居民互动的房间打造 5 件套，长期收益可观。</p></div>
+<div class="tip t-sky"><div class="tlabel">🎮 15 · 节奏为王</div><p>Heartopia 没有体力限制，但不要为了效率忘记享受游戏本身。慢慢探索、帮助邻居、欣赏季节变化——这正是这款游戏最大的魅力所在。</p></div>
+</div>`},
+
+'all-codes':{t:'Heartopia 礼包码完整列表',s:'礼包码',tm:'3 min',next:'guide-howredeem',nt:'兑换步骤图文教程',body:`
+<h2>当前有效码（2026年6月13日核验）</h2>
+<p>以下礼包码经 PCGamesN（6月12日更新）与 Pocket Tactics 交叉核验，确认有效。码有时效，建议立即兑换。</p>
+<div class="acodes">
+<div class="acr"><span class="acr-c">p9m4r1a6k7</span><span class="acr-r">许愿星 + 漫步橡木 + 咖啡豆（6月最新）</span><button class="acopy" onclick="doCopy(this,'p9m4r1a6k7')">复制</button></div>
+<div class="acr"><span class="acr-c">shakeurbody</span><span class="acr-r">6月6日特别礼包（6月最新）</span><button class="acopy" onclick="doCopy(this,'shakeurbody')">复制</button></div>
+<div class="acr"><span class="acr-c">Junegift</span><span class="acr-r">月光水晶×50 + 熊猫泡泡枪×5 + 熊猫泡泡枪（倒）×5</span><button class="acopy" onclick="doCopy(this,'Junegift')">复制</button></div>
+<div class="acr"><span class="acr-c">n3k7q5a8m2</span><span class="acr-r">许愿星×3 + 漫步橡木 + 咖啡豆</span><button class="acopy" onclick="doCopy(this,'n3k7q5a8m2')">复制</button></div>
+<div class="acr"><span class="acr-c">mayrelax</span><span class="acr-r">许愿星×10 + 木材×5 + 蓝莓×3 + 鱼饵×3</span><button class="acopy" onclick="doCopy(this,'mayrelax')">复制</button></div>
+<div class="acr"><span class="acr-c">mumlove4ever</span><span class="acr-r">许愿星×5 + 肥料×10 + 苹果×10</span><button class="acopy" onclick="doCopy(this,'mumlove4ever')">复制</button></div>
+<div class="acr"><span class="acr-c">r5a8m4q1n6</span><span class="acr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="acopy" onclick="doCopy(this,'r5a8m4q1n6')">复制</button></div>
+<div class="acr"><span class="acr-c">m2q7r6a9k3</span><span class="acr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="acopy" onclick="doCopy(this,'m2q7r6a9k3')">复制</button></div>
+<div class="acr"><span class="acr-c">n8q5m2a4r9</span><span class="acr-r">许愿星×3 + 修复套件×5 + 生长加速×10</span><button class="acopy" onclick="doCopy(this,'n8q5m2a4r9')">复制</button></div>
+<div class="acr"><span class="acr-c">38bloom2026</span><span class="acr-r">美人鱼诱鱼剂×2 + 鸡蛋×10 + 金币×10000</span><button class="acopy" onclick="doCopy(this,'38bloom2026')">复制</button></div>
+<div class="acr"><span class="acr-c">sweetgift314u</span><span class="acr-r">雪羽玫瑰×5 + 彩色烟花棒×2 + 粉色冷焰火×1</span><button class="acopy" onclick="doCopy(this,'sweetgift314u')">复制</button></div>
+<div class="acr"><span class="acr-c">tangyuan0303y</span><span class="acr-r">许愿星×5 + 美人鱼诱鱼剂×3 + 肥料×10</span><button class="acopy" onclick="doCopy(this,'tangyuan0303y')">复制</button></div>
+<div class="acr"><span class="acr-c">dcthx4u</span><span class="acr-r">许愿星×10</span><button class="acopy" onclick="doCopy(this,'dcthx4u')">复制</button></div>
+</div>
+<div class="tbox"><b>⚠️ 重要提示</b>代码区分大小写，建议直接复制粘贴，勿手动输入。每账号每码限兑一次。出现"礼品码活动已结束"说明该码已过期。</div>
+<h2>如何获取最新礼包码？</h2>
+<ul><li>关注 Heartopia 官方 Discord（88万+成员），新码通常第一时间发布在公告频道</li><li>关注 XD Games 官方 Twitter/X、Instagram 和 Facebook</li><li>收藏本页面，我们每日核验并更新</li></ul>
+<h2>已确认过期码（请勿尝试）</h2>
+<p>以下码已过期：<span class="code-inline">makeawish</span> <span class="code-inline">keepsmiling2026</span> <span class="code-inline">heartopiaplaytime</span> <span class="code-inline">withu2026heartopia</span> <span class="code-inline">letsbuild</span> <span class="code-inline">letsdressup</span> <span class="code-inline">z4p6n8r2</span> <span class="code-inline">SPRINGFEST2026</span> <span class="code-inline">mylittlepony</span> <span class="code-inline">heartopia5m</span> <span class="code-inline">letsparty</span> 等30余个。</p>`},
+
+'guide-howredeem':{t:'礼包码兑换步骤图文教程',s:'礼包码',tm:'2 min',next:'all-codes',nt:'返回礼包码列表',body:`
+<h2>兑换步骤（手机/平板版）</h2>
+<ol><li>打开 Heartopia，进入游戏主界面</li><li>点击屏幕右侧的<b>手机图标</b></li><li>点击右上角<b>设置（齿轮图标）</b></li><li>找到右下角<b>「兑换码」按钮</b>，点击进入</li><li>将礼包码<b>粘贴</b>进输入框（建议粘贴不要手打）</li><li>点击<b>确认/兑换</b></li><li>返回小屋，走到<b>门口邮箱</b>领取奖励</li></ol>
+<h2>兑换步骤（PC Steam版）</h2>
+<ol><li>打开游戏，按 Tab 键打开手表界面</li><li>点击设置图标</li><li>在 General 标签下找到 Redeem Code</li><li>输入代码，点击确认</li><li>到小屋门口邮箱领取</li></ol>
+<div class="tbox"><b>常见问题</b>「礼品码活动已结束」= 已过期。「该礼品码不存在」= 代码有误，检查大小写和空格。「您已领取过该礼品码」= 同账号已兑换过。</div>
+<div class="infobox">部分奖励（如家具、服装）需要到背包或邮件箱手动领取，不会自动出现在库存中。</div>`},
+
+'codes-expired':{t:'Heartopia 已过期礼包码存档',s:'礼包码',tm:'1 min',next:'all-codes',nt:'查看当前有效码',body:`
+<h2>已过期码完整列表</h2>
+<p>以下礼包码已确认失效，仅作记录存档，<b>请勿尝试兑换</b>。</p>
+<ul>
+<li><span class="code-inline">makeawish</span> — 月光水晶×50（5月过期）</li>
+<li><span class="code-inline">keepsmiling2026</span> — 许愿星×5 + 诱鱼剂×3 + 肥料×10（5月过期）</li>
+<li><span class="code-inline">heartopiaplaytime</span> — 石头×10 + 稀有木材×6（5月过期）</li>
+<li><span class="code-inline">withu2026heartopia</span> — 修复套件×3 + 金币×5000（5月过期）</li>
+<li><span class="code-inline">letsbuild</span> — 许愿星×15 + 金币×5000（1月过期）</li>
+<li><span class="code-inline">letsdressup</span> — 许愿星×5 + 金币×5000（1月过期）</li>
+<li><span class="code-inline">SPRINGFEST2026</span> — 春季活动码（4月过期）</li>
+<li><span class="code-inline">z4p6n8r2</span> — 早期启动码（1月过期）</li>
+<li><span class="code-inline">heartopia5m</span> — 500万下载纪念码（2月过期）</li>
+<li><span class="code-inline">heartopia10m</span> — 1000万下载纪念码（3月过期）</li>
+<li><span class="code-inline">letsparty</span> / <span class="code-inline">mylittlepony</span> / <span class="code-inline">top1thanks</span> 等早期活动码</li></ul>`},
+
+'guide-beginner':{t:'心动小镇新手入门完全指南',s:'新手攻略',tm:'8 min',next:'guide-dg',nt:'D.G.等级系统详解',body:`
+<h2>开局第一小时核心节点</h2>
+<ul><li><b>角色创建：</b>自定义外貌，所有选项后续均可更改，不用纠结</li><li><b>领取初始房屋：</b>获得 2 个地块，是家园建造的起点</li><li><b>遇见凡雅：</b>钓鱼导师来访，教基础操作，完成后解锁钓鱼爱好</li><li><b>加入 D.G. 公会：</b>开始主线进阶系统，大多数内容解锁都依赖于此</li></ul>
+<div class="tbox"><b>💡 核心建议</b>爱好扩展券数量有限，优先解锁钓鱼（默认）和烹饪，这是最稳定的金币链路，其余爱好等级别提升后再考虑。</div>
+<h2>第一周最优路线</h2>
+<ol><li>每天完成 5 个居民日常请求（贡献奖章来源最稳定）</li><li>新手湖钓鱼 + 烹饪鲜鱼汤出售（稳定金币来源）</li><li>与凡雅、米拉互动，尽快提升好感度解锁任务线奖励</li><li>注意查看每日天气，雨天专门去钓彩虹鱼</li></ol>
+<h2>爱好解锁优先级推荐</h2>
+<ol><li>🎣 钓鱼（默认解锁）</li><li>🍳 烹饪（利润最高）</li><li>🌱 园艺（降低烹饪成本）</li><li>🦜 观鸟 / 🦋 捉虫（图鉴成就奖励）</li><li>🐱 猫咪 / 🐶 狗狗饲养（娱乐向）</li></ol>`},
+
+'guide-dg':{t:'D.G.会员等级系统详解',s:'新手攻略',tm:'5 min',next:'guide-energy',nt:'精力与爱好解锁攻略',body:`
+<h2>什么是D.G.等级？</h2>
+<p>D.G.（Developer Guild）是心动小镇的主线进阶系统。通过积累贡献奖章提升等级，每级解锁新地图区域、新地块、新爱好扩展券等内容。</p>
+<h2>各等级解锁内容概览</h2>
+<ul><li><b>1–3级：</b>基础爱好、初始地图区域、爱好扩展券×2</li><li><b>4–6级：</b>月光湾深处等新区域、更多地块、爱好扩展券×2</li><li><b>7–10级：</b>高级家具系列、传说鱼专属钓点、稀有种子配方</li></ul>
+<h2>最快升级方式</h2>
+<ol><li>每日完成 5 个居民请求 → <b>+50 奖章</b>（最稳定）</li><li>参加限时活动和每周任务 → +20–100 奖章</li><li>完成图鉴成就 → +10–50 奖章（一次性）</li><li>小游戏活动 → 奖章加成</li></ol>
+<div class="infobox">每日居民请求是最高频的奖章来源，每天务必优先完成，不要跳过。</div>`},
+
+'guide-energy':{t:'精力与爱好解锁攻略',s:'新手攻略',tm:'4 min',next:'guide-beginner',nt:'返回新手入门指南',body:`
+<h2>精力系统说明</h2>
+<p>每项活动消耗精力值，精力耗尽后活动效率大幅降低。精力恢复方式：</p>
+<ul><li>游戏内时间自然恢复（约每小时 20 点）</li><li>食用烹饪食物（不同食物恢复量不同，许愿团子效果最好）</li><li>在小屋床上休息（完全恢复，消耗游戏内 8 小时）</li></ul>
+<h2>精力最大化策略</h2>
+<ul><li>烹饪炉可离线运作，出门钓鱼时让炉子同时工作</li><li>出门前先睡觉补满精力，再开始高强度活动</li><li>携带备用食物，确保精力不在关键时刻耗尽（如守传说鱼时）</li></ul>
+<h2>爱好扩展券管理</h2>
+<p>扩展券全局有限，推荐解锁顺序：<b>烹饪 → 园艺 → 观鸟/捉虫 → 宠物</b>。不建议在初期就把所有券用完，留两张应对后续新内容解锁。</p>`},
+
+'fishing-full':{t:'Heartopia 钓鱼全图鉴 · 94种完整数据',s:'钓鱼攻略',tm:'数据库',next:'guide-rarefish',nt:'传说鱼定位专项攻略',body:`
+<h2>钓鱼核心机制</h2>
+<p>钓鱼受<b>地点 × 天气 × 时间段</b>三个变量控制，同一地点在不同条件下鱼种完全不同。稀有度越高的鱼，条件越严苛。</p>
+<div class="tbox"><b>💡 效率提示</b>使用「美人鱼诱鱼剂」可在 2 小时内将稀有鱼出现概率提升约 40%。可通过礼包码 <span class="code-inline">tangyuan0303y</span> 免费获取 3 个。</div>
+<h2>按稀有度分类</h2>
+<h3>传说级（1000金+）</h3>
+<ul>
+<li><b>深海鲨</b>：深海区 / 雷暴夜 / 22:00–04:00 / 1200金</li>
+<li><b>星河鲸</b>：月光湾深处（D.G.≥5）/ 满月晴夜 / 00:00–03:00 / 1800金</li>
+<li><b>古龙鲤</b>：许愿湖 / 仅春分秋分当天 / 05:00–07:00 / 1500金</li></ul>
+<h3>史诗级（500–700金）</h3>
+<ul>
+<li><b>海月水母</b>：月光湾 / 晴夜 / 20:00–02:00 / 680金</li>
+<li><b>金鳞鲤</b>：许愿湖 / 薄雾 / 05:00–08:00 / 560金</li></ul>
+<h3>稀有级（300–450金）</h3>
+<ul>
+<li><b>彩虹鱼</b>：彩虹河上游 / 雨天 / 06:00–10:00 / 320金</li>
+<li><b>夜光鱼</b>：荧光洞 / 任意 / 21:00–03:00 / 380金</li></ul>
+<h3>少见级（100–200金）</h3>
+<ul>
+<li><b>河豚</b>：海湾浅水 / 晴天 / 12:00–16:00 / 130金</li>
+<li><b>章鱼</b>：岩礁区 / 任意 / 18:00–24:00 / 180金</li></ul>
+<div class="infobox">完整94种鱼数据库正在整理中，将分区域、按稀有度逐步补充。欢迎玩家提供补充数据。</div>`},
+
+'guide-rarefish':{t:'传说&史诗鱼定位专项攻略',s:'钓鱼攻略',tm:'6 min',next:'guide-fishing-daily',nt:'每日最优钓鱼路线',body:`
+<h2>守候传说鱼的三大原则</h2>
+<ol><li><b>提前查天气：</b>游戏内天气预报可提前看到第二天天气，雷暴/满月夜提前准备</li><li><b>带足诱鱼剂：</b>诱鱼剂在守候稀有鱼时必备，概率提升约 40%</li><li><b>满精力出发：</b>传说鱼可能需要守候较长时间，确保精力充足</li></ol>
+<h2>深海鲨攻略（推荐优先刷）</h2>
+<ul><li>地点：南侧码头乘船到达深海区</li><li>条件：⚡ 雷暴天 + 22:00–04:00</li><li>策略：带 3 个诱鱼剂，一次雷暴可钓 3–5 条，全部烹饪成「传说刺身」出售收益最高</li></ul>
+<h2>星河鲸攻略（最高单价）</h2>
+<ul><li>地点：月光湾深处，需 D.G. 等级 ≥ 5 才能进入</li><li>条件：🌕 满月晴夜 + 00:00–03:00</li><li>策略：满月日期在游戏日历有标注，提前一天准备好鱼饵和诱鱼剂</li></ul>
+<div class="tbox"><b>⚠️ 注意</b>古龙鲤全年只有春分（3月20日前后）和秋分（9月23日前后）两次机会出现，务必在游戏日历标注提醒。</div>`},
+
+'guide-fishing-daily':{t:'每日最优钓鱼路线',s:'钓鱼攻略',tm:'3 min',next:'fishing-full',nt:'全94种鱼图鉴',body:`
+<h2>普通天气日（无特殊天气）</h2>
+<ol><li>新手湖钓普通鲤鱼（15分钟，积累烹饪原料）</li><li>海湾钓河豚（中午12:00–16:00，额外售价）</li><li>岩礁傍晚顺路钓章鱼（18:00 后）</li></ol>
+<h2>雨天特化路线（高利润）</h2>
+<ol><li>06:00 前往彩虹河上游</li><li>专钓彩虹鱼（配合诱鱼剂）</li><li>全部烹饪成海鲜饭，日收益约 7000–9000 金</li></ol>
+<h2>雷暴夜路线（最高利润）</h2>
+<ol><li>22:00 前往南侧码头乘船到深海区</li><li>专守深海鲨，带足鱼饵 + 诱鱼剂</li><li>烹饪传说刺身出售，一晚收益约 8000–12000 金</li></ol>`},
+
+'recipe-full':{t:'Heartopia 料理食谱全98道数据库',s:'料理攻略',tm:'数据库',next:'guide-gold',nt:'金币最大化日常路线',body:`
+<h2>烹饪系统说明</h2>
+<p>烹饪是心动小镇最重要的金币来源。原材料加工成食物后售价通常翻 1.5–3 倍。烹饪炉可离线运作，充分利用睡觉/出门时间。</p>
+<h2>利润率 Top 7 食谱</h2>
+<ol>
+<li><b>星光蛋糕</b>：面粉×3 + 鸡蛋×2 + 牛奶×1 + 星光果×1，30分钟，420金，<b>+210%</b></li>
+<li><b>许愿团子</b>：糯米×4 + 红豆×3 + 许愿果×1，20分钟，380金，+188%</li>
+<li><b>海鲜饭</b>：彩虹鱼×2 + 大米×3 + 盐×1，15分钟，890金，+178%</li>
+<li><b>炖菜锅</b>：萝卜×3 + 土豆×2 + 肉×2 + 香料×1，25分钟，310金，+155%</li>
+<li><b>鲜鱼汤</b>：鲤鱼×3 + 姜×1 + 葱×2，10分钟，175金，+129%</li>
+<li><b>传说刺身</b>：深海鲨×1 + 芥末×1 + 酱油×2，8分钟，2800金，+133%</li>
+<li><b>蔬菜沙拉</b>：生菜×4 + 西红柿×2 + 橄榄油×1，5分钟，95金，+90%</li>
+</ol>
+<div class="infobox">传说刺身虽然利润率不是最高，但单道菜绝对金额最高（2800金）。深海鲨售价1200金，烹饪后收益翻倍以上。</div>
+<div class="tbox"><b>多炉并行策略</b>解锁多个烹饪炉后，出门钓鱼时所有炉子同时运作。充分利用离线时间，回来直接出售。</div>`},
+
+'guide-gold':{t:'金币最大化：每日最优赚金路线',s:'料理攻略',tm:'5 min',next:'guide-cooking',nt:'烹饪进阶技巧',body:`
+<h2>三条赚金路线（按阶段推荐）</h2>
+<h3>新手期（D.G. 1–3级）</h3>
+<ol><li>新手湖钓 15–20 条鲤鱼（约 20 分钟）</li><li>全部烹饪成鲜鱼汤（10分钟/锅，可离线等）</li><li>出售，日均收入约 2500–3500 金</li></ol>
+<h3>中期（D.G. 4–6级）</h3>
+<ol><li>雨天早晨在彩虹河上游专钓彩虹鱼</li><li>配合美人鱼诱鱼剂，可钓 8–12 条</li><li>烹饪海鲜饭出售，日均收入约 7000–9000 金</li></ol>
+<h3>后期（D.G. 7+级）</h3>
+<ol><li>雷暴夜守深海鲨（22:00–04:00）</li><li>烹饪传说刺身（2800金/道）</li><li>配合星光蛋糕路线，日均收入可超 12000 金</li></ol>
+<div class="tbox"><b>最大化技巧</b>永远不要直接卖原材料，烹饪后再卖。星光蛋糕的利润率最高（+210%），有星光果时优先烹饪。</div>`},
+
+'guide-cooking':{t:'烹饪进阶技巧',s:'料理攻略',tm:'4 min',next:'recipe-full',nt:'返回全食谱数据库',body:`
+<h2>多炉并行策略</h2>
+<p>同时运作多个烹饪炉是效率关键。推荐工作流：出门钓鱼前启动所有炉子，回来直接出售成品，将空闲时间全部转化为产出。</p>
+<h2>烹饪等级提升</h2>
+<p>重复烹饪同一菜品会提升该菜的熟练度，最高等级时：</p>
+<ul><li>烹饪时间缩短 50%</li><li>该菜售价提升 20%</li><li>偶尔产出「精品版」，售价额外+30%</li></ul>
+<h2>食材管理建议</h2>
+<ul><li>大米、盐、姜、葱：园艺自给自足，无需购买</li><li>稀有果实（星光果、许愿果）：单独存放，优先用于高利润菜</li><li>海鲜原料：不要直接卖，烹饪后售价翻倍</li></ul>`},
+
+'guide-home':{t:'家园建造完全攻略',s:'家园攻略',tm:'10 min',next:'guide-furniture',nt:'家具套装加成一览',body:`
+<h2>地块系统</h2>
+<p>开局获得 2 个地块，D.G. 等级提升后可解锁更多。每个地块独立装修，风格互不影响。建议第一个地块打造功能性（钓鱼/烹饪设施），第二个打造居住感。</p>
+<h2>解锁更多地块的条件</h2>
+<ul><li>D.G. 等级达到特定阶段自动解锁</li><li>完成特定居民任务线后解锁专属地块</li></ul>
+<h2>家具套装加成机制</h2>
+<p>在同一房间摆放同系列家具达到数量门槛，触发套装加成：</p>
+<ul><li>3 件套：居民好感度获取速率 +5%</li><li>5 件套：居民好感度获取速率 +15%，解锁专属装饰动画</li><li>全套（8件+）：额外解锁主题背景音乐</li></ul>
+<div class="tbox"><b>建造建议</b>优先打造能触发 5 件套加成的主题房间，+15% 好感速率对后期关系提升非常明显。</div>`},
+
+'guide-furniture':{t:'家具套装加成完整一览',s:'家园攻略',tm:'数据表',next:'guide-homestyles',nt:'3种风格布局灵感',body:`
+<h2>套装加成规则</h2>
+<p>同一房间内摆放同系列家具，达到数量门槛触发加成。家具必须在同一房间内才计数，跨房间不生效。</p>
+<h2>主要家具系列</h2>
+<ul>
+<li><b>四季和风系列</b>：3件 +5%，5件 +15%，8件 专属BGM</li>
+<li><b>北境系列</b>：3件 +5%，5件 +15%，8件 专属BGM</li>
+<li><b>都市轻奢系列</b>：3件 +5%，5件 +15%，8件 专属BGM</li>
+<li><b>星光系列（稀有）</b>：3件 +8%，5件 +20%，8件 专属BGM + 加速技能</li>
+<li><b>深海系列（史诗）</b>：3件 +10%，5件 +25%，8件 专属视觉效果 + 加速技能</li>
+</ul>
+<div class="infobox">星光系列和深海系列的加成更高，但获取难度更大。初期用普通系列凑 5 件套即可。</div>`},
+
+'guide-homestyles':{t:'3种家园风格布局参考',s:'家园攻略',tm:'图文',next:'guide-home',nt:'返回家园建造完全攻略',body:`
+<h2>日系和风</h2>
+<p><b>整体氛围：</b>宁静、自然、内敛。色调以米白、浅木色、苔绿为主。</p>
+<ul><li>入口：纸拉门 + 石灯笼（「四季和风」系列）</li><li>主厅：榻榻米地板 + 低矮茶桌 + 坐垫</li><li>装饰：盆景、扇面画、简单花器</li></ul>
+<h2>北欧简约</h2>
+<p><b>整体氛围：</b>干净、明亮、功能性。色调以白色、浅灰、原木为主。</p>
+<ul><li>主厅：白墙 + 原木地板 + 简洁线条沙发（「北境」系列）</li><li>装饰：几何图案地毯 + 铁艺吊灯 + 大量留白</li></ul>
+<h2>现代轻奢</h2>
+<p><b>整体氛围：</b>精致、有质感。色调以深灰、金色、白色为主。</p>
+<ul><li>主厅：大理石纹地板 + 金属框架沙发（「都市轻奢」系列）</li><li>装饰：金色烛台 + 抽象画 + 水晶摆件</li></ul>`},
+
+'bird-full':{t:'Heartopia 鸟类图鉴全68种',s:'图鉴攻略',tm:'数据库',next:'insect-full',nt:'全76种昆虫图鉴',body:`
+<h2>观鸟基础</h2>
+<p>观鸟需持有相机，<b>不能奔跑</b>，快速移动会惊走鸟类。靠近时保持步行，距离 3–5 格时拍摄最稳定。</p>
+<h2>提升拍摄成功率</h2>
+<ul><li>在鸟类食槽放置对应食物，鸟会停留更长时间</li><li>蹲下靠近（按蹲键）成功率更高</li><li>雨后放晴的清晨是鸟类最活跃时段</li></ul>
+<h2>传说鸟速查</h2>
+<ul>
+<li><b>星夜鹰</b>：山顶观星台 / 秋冬 / 21:00–02:00 / <b>流星雨夜必现</b></li>
+<li><b>幻羽凤凰</b>：古神殿遗址（D.G.≥8）/ 春节庆典期间限定</li>
+<li><b>极光信使</b>：北境冰原（冬季解锁）/ 极光天气 / 全天</li></ul>
+<h2>一日观鸟路线（覆盖约35种）</h2>
+<ol><li>07:00 广场树丛（普通鸟 8–10 种）</li><li>09:00 热带花园（夏季稀有鸟）</li><li>14:00 月光湾湖畔（水鸟）</li><li>21:00 山顶观星台（夜行鸟）</li></ol>`},
+
+'insect-full':{t:'Heartopia 昆虫图鉴全76种',s:'图鉴攻略',tm:'数据库',next:'guide-collection',nt:'图鉴速通最优路线',body:`
+<h2>捉虫基础</h2>
+<p>捉虫需持有虫网。昆虫对振动极度敏感，<b>必须蹲下缓慢靠近</b>，否则立即飞走。靠近到 2 格内挥网成功率最高。</p>
+<h2>各季节主要昆虫</h2>
+<ul>
+<li><b>春季（约18种）：</b>彩纹毛毛虫、春野蝶、翠绿金龟等</li>
+<li><b>夏季（约40种）：</b>月光蝶、星火萤、热带锹形虫等（最多）</li>
+<li><b>秋季（约12种）：</b>幻彩甲虫、秋叶螳螂等</li>
+<li><b>冬季（约6种）：</b>雪晶蛾、冰晶蚱蜢等</li></ul>
+<h2>传说昆虫速查</h2>
+<ul>
+<li><b>幻彩甲虫</b>：古树根部 / 秋季 / 全天 / 晴天概率↑</li>
+<li><b>月光蝶王</b>：月光湾深处 / 夏季满月夜 / 21:00–01:00</li></ul>
+<div class="tbox"><b>建议</b>优先在夏季集中攻图鉴，夏季昆虫种类占总数的 53%。一个夏季专注捉虫可完成约 60% 的昆虫图鉴。</div>`},
+
+'guide-collection':{t:'图鉴速通最优路线',s:'图鉴攻略',tm:'5 min',next:'bird-full',nt:'返回鸟类图鉴',body:`
+<h2>速通核心思路</h2>
+<p>图鉴中约 70% 的物种有季节限制，集中在对应季节高频收集，避免跨季等待。<b>夏季是全图鉴收集效率最高的季节</b>，鱼/虫/鸟三类物种数量均最多。</p>
+<h2>一日速通路线（约1小时游戏内时间）</h2>
+<ol>
+<li>05:00–08:00：许愿湖晨钓（薄雾出金鳞鲤）+ 农场灌木观鸟</li>
+<li>08:00–12:00：广场 → 热带花园（鸟类+昆虫）</li>
+<li>12:00–16:00：海湾+岩礁区（海洋鱼类+昆虫）</li>
+<li>18:00–21:00：月光湾花丛（月光蝶等稀有昆虫）</li>
+<li>21:00–02:00：荧光洞（星火萤）+ 山顶（夜行鸟）</li>
+</ol>
+<div class="infobox">使用「观察手记」道具可标记已收集物种，避免在已完成地点浪费时间。</div>`},
+
+'npc-all':{t:'Heartopia 全36位居民好感攻略',s:'居民攻略',tm:'完整图鉴',next:'npc-gifts',nt:'居民礼物偏好速查表',body:`
+<h2>好感度系统说明</h2>
+<p>与居民建立好感度可解锁专属任务线、获得稀有物品奖励，以及提升小镇整体加成效果。每位居民每天只接受一次礼物。</p>
+<h2>好感度等级奖励</h2>
+<ul><li><b>好感 3 级：</b>居民专属任务线解锁</li><li><b>好感 6 级：</b>居民送出稀有礼物</li><li><b>好感 10 级（满级）：</b>解锁专属合作活动 + 永久加成</li></ul>
+<h2>快速提升好感度策略</h2>
+<ul><li>每天投喂「最爱物品」（+30 好感），比普通物品效率高 6 倍</li><li>完成居民日常请求（+20–50 好感，同时获贡献奖章）</li><li><b>生日当天</b>送最爱物品，好感度 ×5（+150），全年最佳冲刺时机</li></ul>
+<h2>优先提升好感度的居民</h2>
+<ol><li><b>凡雅</b>：解锁「钓鱼加成」任务，钓鱼效率 +20%</li><li><b>米拉</b>：解锁「烹饪熟练」任务，烹饪时间缩短 10%</li><li><b>奥文</b>：解锁「星光探索」任务，许愿次数+5</li></ol>`},
+
+'npc-gifts':{t:'居民礼物偏好速查表',s:'居民攻略',tm:'数据表',next:'npc-birthday',nt:'居民生日日历',body:`
+<h2>礼物好感度加成规则</h2>
+<ul><li>最爱物品：+30 好感度</li><li>喜欢物品：+15 好感度</li><li>普通物品：+5 好感度</li><li>厌恶物品：-10 好感度（请避免投喂）</li></ul>
+<h2>核心居民礼物速查</h2>
+<ul>
+<li><b>凡雅（钓鱼导师）</b>：最爱 彩虹鱼·深海鲨·夜光鱼 / 喜欢 任何稀有鱼</li>
+<li><b>米拉（厨师）</b>：最爱 星光蛋糕·海鲜饭·许愿团子 / 喜欢 任何烹饪成品</li>
+<li><b>奥文（学者）</b>：最爱 许愿星·无暇萤石·月光水晶 / 喜欢 任何矿石</li>
+<li><b>艾拉（农场主）</b>：最爱 金苹果·星光果·稀有种子 / 喜欢 任何农作物</li>
+<li><b>雷恩（设计师）</b>：最爱 稀有木材·萤石·水晶装饰品 / 喜欢 任何建材</li>
+<li><b>格莱斯（面包店）</b>：最爱 许愿团子·星光蛋糕·面粉 / 喜欢 任何甜点</li>
+</ul>
+<div class="infobox">通用建议：烹饪成品几乎被所有居民「喜欢」(+15)，不知道投什么时带一道菜准没错。</div>`},
+
+'npc-birthday':{t:'居民生日日历',s:'居民攻略',tm:'日期表',next:'npc-all',nt:'返回居民好感攻略',body:`
+<h2>生日投喂加成</h2>
+<p>居民生日当天，投喂「最爱物品」好感度 ×5（正常 +30 → 生日 +150）。是全年最高效的好感度冲刺时机。</p>
+<h2>游戏内日历</h2>
+<p>居民生日在游戏内日历中有标注，建议每个新季节开始时查看日历，提前备好礼物。</p>
+<h2>已知居民生日（部分）</h2>
+<ul>
+<li><b>凡雅</b>：春季第 3 周（钓鱼爱好者的好日子）</li>
+<li><b>米拉</b>：夏季第 1 周</li>
+<li><b>奥文</b>：秋季第 2 周</li>
+<li><b>艾拉</b>：春季第 1 周</li>
+<li><b>雷恩</b>：夏季第 3 周</li>
+<li><b>格莱斯</b>：冬季第 2 周</li>
+</ul>
+<div class="tbox"><b>建议</b>在游戏日历上为每位你正在培养的居民生日设置提醒。生日当天 ×5 加成是平时送礼效率的 5 倍，不要错过。</div>`},
+
+'npc-vanya':{t:'凡雅·钓鱼导师好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-mila',nt:'米拉·厨师好感度攻略',body:`
+<h2>凡雅是谁？</h2>
+<p>凡雅是心动小镇的钓鱼导师，也是你开局见到的第一位居民。好感满级后解锁「钓鱼大师」称号和钓鱼效率 +20% 的永久加成。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>彩虹鱼、深海鲨、夜光鱼、金鳞鲤</li><li><b>喜欢（+15）：</b>任何稀有或史诗级鱼类</li><li><b>普通（+5）：</b>普通鱼类、钓鱼相关道具</li></ul>
+<h2>任务线解锁条件</h2>
+<ul><li>好感 3 级：解锁「钓鱼进阶」任务，完成后获稀有鱼饵×10</li><li>好感 6 级：解锁「深海探险」任务，完成后解锁深海区特殊钓点</li><li>好感 10 级：解锁钓鱼效率永久 +20%</li></ul>`},
+
+'npc-mila':{t:'米拉·厨师好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-alven',nt:'奥文·学者好感度攻略',body:`
+<h2>米拉是谁？</h2>
+<p>米拉是小镇厨师，掌管镇上餐厅。好感满级后解锁稀有食谱配方和烹饪时间缩短 10% 的永久加成。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>星光蛋糕、海鲜饭、许愿团子、传说刺身</li><li><b>喜欢（+15）：</b>任何烹饪成品（包括普通鱼汤）</li><li><b>普通（+5）：</b>烹饪原材料（蔬菜、面粉等）</li></ul>
+<h2>任务线解锁</h2>
+<ul><li>好感 3 级：解锁「料理秘诀」任务，奖励稀有配方×3</li><li>好感 6 级：解锁「美食探索」任务，奖励烹饪加速道具</li><li>好感 10 级：烹饪时间永久缩短 10%</li></ul>`},
+
+'npc-alven':{t:'奥文·星灵学者好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-ella',nt:'艾拉·农场主好感度攻略',body:`
+<h2>奥文是谁？</h2>
+<p>奥文是研究星灵和许愿系统的神秘学者。好感满级后解锁许愿次数+5 的永久加成，对农业和收集玩家非常有价值。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>许愿星、无暇萤石、月光水晶</li><li><b>喜欢（+15）：</b>任何矿石、萤石、水晶类物品</li><li><b>普通（+5）：</b>普通石头、木材</li></ul>
+<h2>任务线解锁</h2>
+<ul><li>好感 3 级：解锁「星空研究」任务，奖励稀有矿石地图</li><li>好感 6 级：解锁「流星许愿」增强，每次流星雨许愿次数+3</li><li>好感 10 级：许愿次数永久 +5</li></ul>`},
+
+'npc-ella':{t:'艾拉·农场主好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-rain',nt:'雷恩·设计师好感度攻略',body:`
+<h2>艾拉是谁？</h2>
+<p>艾拉管理小镇农场，是园艺爱好者的重要导师。好感满级后解锁稀有种子定期补给和农作物产量 +15% 的加成。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>金苹果、星光果、稀有种子包</li><li><b>喜欢（+15）：</b>任何农场产出（普通蔬菜水果均可）</li><li><b>普通（+5）：</b>肥料、园艺工具</li></ul>`},
+
+'npc-rain':{t:'雷恩·设计师好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-grace',nt:'格莱斯·面包店攻略',body:`
+<h2>雷恩是谁？</h2>
+<p>雷恩是小镇家居设计师，提供家具购买和装修灵感。好感满级后解锁独家稀有家具图纸和装修费用折扣 10%。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>稀有木材、无暇萤石、水晶装饰品</li><li><b>喜欢（+15）：</b>任何木材、矿石、建筑材料</li><li><b>普通（+5）：</b>普通石头、普通木材</li></ul>`},
+
+'npc-grace':{t:'格莱斯·面包店好感度攻略',s:'居民攻略',tm:'4 min',next:'npc-all',nt:'返回全居民攻略',body:`
+<h2>格莱斯是谁？</h2>
+<p>格莱斯是小镇面包店老板，是经验丰富的烹饪前辈。好感满级后每天赠送一个随机烘焙成品，以及解锁独家烘焙配方×5。</p>
+<h2>礼物偏好</h2>
+<ul><li><b>最爱（+30）：</b>许愿团子、星光蛋糕、精品面粉</li><li><b>喜欢（+15）：</b>任何甜点类烹饪成品</li><li><b>普通（+5）：</b>普通食材（面粉、鸡蛋、牛奶）</li></ul>`},
+
+'guide-medal':{t:'贡献奖章快速积累攻略',s:'资源攻略',tm:'3 min',next:'guide-resources',nt:'资源管理与库存技巧',body:`
+<h2>贡献奖章是什么？</h2>
+<p>贡献奖章是 D.G. 等级提升的核心资源。每日上限约 200–300 枚，合理安排每日任务可最大化获取。</p>
+<h2>奖章来源效率排名</h2>
+<ol><li>每日 5 个居民请求 → +50 奖章（最稳定，每日必做）</li><li>每周任务 → +100–200 奖章（周一刷新）</li><li>限时活动小游戏 → +20–100 奖章（活动期间重点关注）</li><li>图鉴成就首次完成 → +10–50 奖章（一次性，优先完成）</li></ol>
+<div class="tbox"><b>核心原则</b>每天的 5 个居民请求是不可跳过的。连续 7 天完成每日请求还有连击奖励，额外 +50 奖章。</div>`},
+
+'guide-resources':{t:'资源管理与库存技巧',s:'资源攻略',tm:'4 min',next:'guide-gold',nt:'金币最大化路线',body:`
+<h2>库存分类管理建议</h2>
+<ul><li><b>立即消耗：</b>普通鱼类（直接烹饪，不要存放太多）</li><li><b>按需保留：</b>烹饪辅料（盐、姜、葱，维持 20 份左右库存）</li><li><b>优先级保留：</b>稀有鱼和星光果（等待最高利润食谱）</li><li><b>长期积累：</b>修复套件和诱鱼剂（留用传说鱼守候）</li></ul>
+<h2>背包扩展建议</h2>
+<p>背包扩展件购买后自动生效，不需要手动使用。优先扩展到 40 格以上，避免钓鱼时因背包满而被迫中断。</p>
+<h2>仓库使用技巧</h2>
+<p>仓库容量远大于背包，定期将烹饪成品转入仓库，保持背包空间充足用于钓鱼和收集活动。</p>`}
+
+};
+
+// UI FUNCTIONS
+function showHome(){
+  document.getElementById('pg-home').style.display='';
+  document.getElementById('pg-art').style.display='none';
+  document.getElementById('fab-back').classList.remove('show');
+  document.querySelectorAll('.navlinks a').forEach(a=>a.classList.remove('on'));
+  document.querySelectorAll('.navlinks a')[0].classList.add('on');
+  window.scrollTo(0,0);
+}
+
+function goSec(id){
+  showHome();
+  setTimeout(()=>{
+    const el=document.getElementById(id);
+    if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  },60);
+}
+
+function openArt(id){
+  const a=DB[id];
+  if(!a){console.warn('Article not found:',id);return;}
+  document.getElementById('pg-home').style.display='none';
+  document.getElementById('pg-art').style.display='';
+  document.getElementById('fab-back').classList.add('show');
+  document.getElementById('art-title').textContent=a.t;
+  document.getElementById('art-bc').textContent=a.t.length>28?a.t.substring(0,28)+'…':a.t;
+  document.getElementById('art-sec-link').textContent=a.s||'攻略';
+  document.getElementById('art-time').textContent='⏱ '+a.tm;
+  document.getElementById('art-body').innerHTML=a.body;
+  let nav=`<button class="artnav-btn" onclick="showHome()"><small>返回</small><b>🏠 首页</b></button>`;
+  if(a.next&&DB[a.next]) nav+=`<button class="artnav-btn" onclick="openArt('${a.next}')"><small>下一篇</small><b>${a.nt}</b></button>`;
+  document.getElementById('art-nav').innerHTML=nav;
+  window.scrollTo(0,0);
+}
+
+function doCopy(btn,code){
+  const done=()=>{const o=btn.textContent;btn.textContent='✓ 已复制';btn.classList.add('ok');setTimeout(()=>{btn.textContent=o;btn.classList.remove('ok');},2200);};
+  if(navigator.clipboard){navigator.clipboard.writeText(code).then(done).catch(()=>{fallback(code);done();});}
+  else{fallback(code);done();}
+}
+function fallback(t){const ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+
+function swTab(btn,id){
+  document.querySelectorAll('.dtab').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.dbody').forEach(d=>d.style.display='none');
+  btn.classList.add('on');
+  document.getElementById(id).style.display='block';
+}
+
+function toggleLang(){alert('English version coming soon!\nWe are actively building the English guide. Bookmark this page and check back soon.');}
+</script>
+</body>
+</html>
